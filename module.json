@@ -1,6 +1,7 @@
 {
   "id": "vyklades-astral-knight",
   "title": "Vyklade's Astral Knight",
+  "download":"https://github.com/EikoSakura/astralknight/releases/download/1.0.0/module.zip",
   "version": "1.0.0",
   "compatibility": {
     "minimum": "13",
